@@ -227,6 +227,15 @@
       gsap.to(img, { autoAlpha: on ? 1 : 0, duration: 0.5, overwrite: 'auto' });
     });
   }
+  /* Only one hero word is ever visible. The old code relied on the chars'
+     yPercent ±100 alone to hide inactive words, but the titles were
+     full-hero-height boxes, so a char shifted by one line-height stayed
+     inside the box and every word showed at once. The CSS now gates each
+     title with visibility (see main.css); the class flips in the same call
+     that starts a word's rise, after the previous word has fallen. */
+  function setActiveTitle(i) {
+    heroTitles.forEach(function (t, k) { t.classList.toggle('is-active', k === i); });
+  }
   heroTitles.forEach(function (title, i) {
     var chars = heroChars(i);
     gsap.set(chars, { yPercent: i === 0 ? 0 : 100 });
@@ -236,6 +245,7 @@
     for (var w = 1; w < heroTitles.length; w++) {
       (function (idx) {
         heroTl.call(function () {
+          setActiveTitle(idx);
           setHeroImage(idx);
           scrambleWord(heroTitles[idx]);
         });
@@ -252,6 +262,7 @@
     (function () {
       var idx = 0;
       heroTl.call(function () {
+        setActiveTitle(idx);
         setHeroImage(idx);
         scrambleWord(heroTitles[idx]);
       });
