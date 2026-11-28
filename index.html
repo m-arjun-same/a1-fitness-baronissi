@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A1 Fitness — ECIL, Hyderabad</title>
+<meta name="description" content="A1 Fitness is a unisex gym in ECIL, Hyderabad. Modern equipment, expert trainers. Grand opening 11 November 2026.">
+<meta name="theme-color" content="#232323">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23ef400b'/%3E%3Ctext x='32' y='44' font-family='Arial Black,Arial,sans-serif' font-size='30' font-weight='900' text-anchor='middle' fill='%23000'%3EA1%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/main.css?v=1">
+<script>
+/* Loader failsafe: if the main script fails, the loader still exits. */
+window.__a1LoaderDone = false;
+setTimeout(function(){
+  if(!window.__a1LoaderDone){
+    var l = document.getElementById('loader');
+    if(l){ l.style.display = 'none'; }
+  }
+}, 5000);
+</script>
+<noscript><style>.loader{display:none !important;}</style></noscript>
+</head>
+<body>
+<div class="page-wrapper">
+
+  <!-- Loader -->
+  <div class="loader reversed" id="loader" aria-hidden="true">
+    <div class="loader-logo">A1</div>
+    <div class="loader-scramble" data-randomize="loop">GET READY.</div>
+    <div class="loader_text">LOADING</div>
+    <div class="loader_number" id="loaderNumber">0</div>
+  </div>
+
+  <!-- Page transition grid (13 x 9, filled by JS) -->
+  <div class="transition-grid" id="transitionGrid" aria-hidden="true"></div>
+
+  <!-- Rotate-phone alert (mobile landscape only) -->
+  <div class="landscape-alert" aria-hidden="true">ROTATE<br>YOUR PHONE</div>
+
+  <!-- Fixed bottom-centre nav pill -->
+  <nav class="section_nav" aria-label="Main navigation">
+    <div class="nav-pos-center" id="navPosCenter">
+      <div class="fixed-bar-wrapper" id="navPill">
+        <a class="nav-home-tile" href="index.html" aria-label="A1 Fitness — home">A1</a>
+        <button class="nav-burger" id="navBurger" aria-label="Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <div class="nav-bar-link-wrapper">
+          <div class="nav-bar-links">
+            <a class="nav-bar-item" href="#contatti"><span class="nav-text">Join</span></a>
+            <a class="nav-bar-item" href="#" data-unbuilt="trainers"><span class="nav-text">Trainers</span></a>
+            <a class="nav-bar-item" href="#" data-unbuilt="gallery"><span class="nav-text">Gallery</span></a>
+            <a class="nav-bar-item" href="#" data-unbuilt="plans"><span class="nav-text is-orange">Plans</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="nav-pos-left" id="navPosLeft"></div>
+  </nav>
+
+  <!-- Mobile full-screen menu -->
+  <div class="menu_wrap" id="menuWrap" aria-hidden="true">
+    <div class="menu-links">
+      <a href="index.html">Home</a>
+      <a href="#contatti">Join</a>
+      <a href="#" data-unbuilt="trainers">Trainers</a>
+      <a href="#" data-unbuilt="gallery">Gallery</a>
+      <a href="#" data-unbuilt="plans" class="is-orange">Plans</a>
+    </div>
+    <div class="menu-foot">A1 Fitness — ECIL, Hyderabad<br>3rd Floor, above King&rsquo;s Palace, SP Nagar</div>
+    <div class="menu-nav-slot" id="menuNavSlot"></div>
+  </div>
+
+  <main>
+    <!-- 4.1 Hero -->
+    <section id="hero" class="section_hero">
+      <div class="hero_component">
+        <div class="hero-bg-wrapper" id="heroBgWrapper">
+          <img class="hero-bg-image is-active" src="assets/img/hero-1.jpg" alt="A1 Fitness — barbell in a dim gym" data-index="0">
+          <img class="hero-bg-image" src="assets/img/hero-2.jpg" alt="A1 Fitness — mirrored weight machines in a dark gym" data-index="1">
+          <img class="hero-bg-image" src="assets/img/hero-3.jpg" alt="A1 Fitness — dark gym interior with weights" data-index="2">
+          <img class="hero-bg-image" src="assets/img/hero-4.jpg" alt="A1 Fitness — silhouette weightlifting in a dark gym" data-index="3">
+          <img class="hero-bg-image" src="assets/img/hero-1.jpg" alt="A1 Fitness — barbell in a dim gym" data-index="4">
+        </div>
+        <div class="hero-titles" id="heroTitles">
+          <h1 class="hero-title is-active" data-index="0">A1</h1>
+          <h1 class="hero-title is-orange" data-index="1">FITNESS</h1>
+          <h1 class="hero-title" data-index="2">ECIL</h1>
+          <h1 class="hero-title is-orange" data-index="3">HYDERABAD</h1>
+          <h1 class="hero-title" data-index="4">A1</h1>
+        </div>
+        <div class="hero-text-info top">ECIL<br>HYDERABAD</div>
+        <div class="hero-text-info bottom">SCROLL</div>
+        <a class="hero-text-info bottom-right" href="#contatti">NOW OPEN<br>11 NOV 2026</a>
+      </div>
+    </section>
+
+    <!-- 4.2 Manifesto -->
+    <section id="about" class="section_about">
+      <p class="about-meta-top small-caps" data-randomize="true">NOW OPEN&nbsp;&nbsp;/&nbsp;&nbsp;UNISEX GYM&nbsp;&nbsp;/&nbsp;&nbsp;ECIL, HYDERABAD</p>
+
+      <div class="about-title-top-wrapper">
+        <h2 class="about-title-top" id="aboutTitleTop">DISCIPLINE.</h2>
+      </div>
+
+      <div class="about-image-wrapper">
+        <div class="about-image-row r1" id="row-1">
+          <div class="curtain" id="courtain-1"></div>
+          <img id="img-about-1" src="assets/img/about-1.jpg" alt="A1 Fitness — dumbbells on a rack in a dim gym">
+        </div>
+        <div class="about-image-row r2" id="row-2">
+          <div class="curtain" id="courtain-2"></div>
+          <img id="img-about-2" src="assets/img/about-2.jpg" alt="A1 Fitness — training with weights">
+        </div>
+      </div>
+
+      <div class="about-title-wrapper">
+        <h2 class="about-title-middle" id="aboutTitleMiddle">BUILDS.</h2>
+      </div>
+      <p class="about-join small-caps" data-randomize="true">JOIN US.</p>
+
+      <div class="about-image-wrapper">
+        <div class="about-image-row r3" id="row-3">
+          <div class="curtain" id="courtain-3"></div>
+          <img id="img-about-3" src="assets/img/about-3.jpg" alt="A1 Fitness — single dumbbell lit in red">
+        </div>
+        <div class="about-image-row r4" id="row-4">
+          <div class="curtain" id="courtain-4"></div>
+          <img id="img-about-4" src="assets/img/about-4.jpg" alt="A1 Fitness — training in a dim gym">
+        </div>
+      </div>
+
+      <h2 class="about-title-bottom" id="aboutTitleBottom">REAL STRENGTH.</h2>
+
+      <div class="about-image-wrapper">
+        <div class="about-image-row r5" id="row-5">
+          <div class="curtain" id="courtain-5"></div>
+          <img id="img-about-5" src="assets/img/about-5.jpg" alt="A1 Fitness — training together in the gym">
+        </div>
+      </div>
+
+      <div class="about-meta-bottom">
+        <p class="about-text-bottom is-small">©2026<br>A1 FITNESS<br>SINCE 2026<br>ALL RIGHTS RESERVED.</p>
+        <p class="about-text-bottom">Your fitness. Our priority. Where champions train. Discipline builds real strength.</p>
+        <p class="about-text-bottom is-small" data-randomize="true">AT THE GYM.</p>
+      </div>
+    </section>
+
+    <!-- 4.3 Join / info -->
+    <section class="section_info" id="info">
+      <div class="info-top-wrapper">
+        <a class="info-top-right" href="#" data-unbuilt="gallery" aria-label="Photo gallery — coming soon">
+          <img src="assets/img/gallery.jpg" alt="A1 Fitness — gym interior with dumbbell rack">
+          <h2 class="info-top-right-title">PHOTO<br>GALLERY</h2>
+          <span class="info-top-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+        <div class="info-top-left" id="contatti">
+          <h2 class="info-form-title">WANT TO JOIN US?</h2>
+          <form class="join-form" id="joinForm" novalidate>
+            <div class="form-row">
+              <input class="form-field is-white" type="text" name="firstName" placeholder="First Name" aria-label="First Name" required>
+              <input class="form-field is-white" type="text" name="lastName" placeholder="Last Name" aria-label="Last Name" required>
+            </div>
+            <input class="form-field is-white" type="email" name="email" placeholder="Email" aria-label="Email" required>
+            <input class="form-field is-white" type="tel" name="phone" placeholder="Phone" aria-label="Phone" required>
+            <div class="form-foot">
+              <button class="button" type="submit">SEND</button>
+              <label class="checkbox-form">
+                <input type="checkbox" name="privacy" required>
+                <span class="checkbox-label">I accept the <a href="#" data-unbuilt="privacy">Privacy Policy</a>.</span>
+              </label>
+            </div>
+            <p class="form-success" id="formSuccess">Thanks! We&rsquo;ve received your request.</p>
+            <p class="form-error" id="formError">Oops! Something went wrong, please try again.</p>
+          </form>
+        </div>
+      </div>
+
+      <div class="info-bottom-wrapper">
+        <div class="info-bottom-left" id="nowOpenCard" role="button" tabindex="0" aria-expanded="false">
+          <div class="info-bottom-left-top">
+            <h2 class="info-bottom-left-title">NOW OPEN</h2>
+            <span class="info-bottom-left-date">11-11-2026</span>
+          </div>
+          <h3 class="info-bottom-left-game">A1 FITNESS ECIL</h3>
+          <span class="info-bottom-arrow" aria-hidden="true">&#8599;</span>
+        </div>
+        <div class="info-bottom-right">
+          <p class="info-point-game">11</p>
+          <div class="info-bottom-score-wrapper">
+            <span class="info-bottom-score-date">11 NOVEMBER 2026</span>
+            <p class="info-bottom-score">GRAND OPENING</p>
+            <span class="info-bottom-score-teams">A1 FITNESS<br>ECIL HYDERABAD</span>
+          </div>
+          <p class="info-point-game">26</p>
+        </div>
+      </div>
+
+      <!-- Verified facts only — expands from the NOW OPEN card -->
+      <div class="schedule-list" id="scheduleList" aria-hidden="true">
+        <div class="schedule-list-inner">
+          <div class="schedule-item">
+            <span class="schedule-text-date">11 NOV 2026</span>
+            <h3 class="schedule-text-team">GRAND OPENING — 7:00 PM</h3>
+            <span class="schedule-text-info">Opening ceremony</span>
+          </div>
+          <div class="schedule-item">
+            <span class="schedule-text-date">INAUGURATED BY</span>
+            <h3 class="schedule-text-team">MARRI RAJASEKHAR REDDY GARU, MLA</h3>
+            <span class="schedule-text-info">Grand opening ceremony</span>
+          </div>
+          <div class="schedule-item">
+            <span class="schedule-text-date">FIND US</span>
+            <h3 class="schedule-text-team">3RD FLOOR ABOVE KING&rsquo;S PALACE, SP NAGAR</h3>
+            <span class="schedule-text-info">Moula Ali / ECIL, Hyderabad</span>
+          </div>
+          <div class="schedule-item">
+            <span class="schedule-text-date">AT THE GYM</span>
+            <h3 class="schedule-text-team">MODERN EQUIPMENT &bull; EXPERT TRAINERS</h3>
+            <span class="schedule-text-info">Unisex gym</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4.5 Footer -->
+    <footer class="section_footer" id="footerSection">
+      <div class="footer-component">
+        <div class="footer-top">
+          <a class="footer-link" href="tel:+919032506369">CALL -&gt;</a>
+          <a class="footer-link" href="https://www.instagram.com/a1fitnessgym.ecil/" target="_blank" rel="noopener">INSTAGRAM -&gt;</a>
+        </div>
+        <h2 class="footer-title">A1 FITNESS</h2>
+        <div class="footer-bottom">
+          <a class="footer-link" href="#" data-unbuilt="privacy">PRIVACY POLICY</a>
+          <span class="footer-link">ECIL &bull; HYDERABAD</span>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Cookie banner (English) -->
+  <div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Cookie consent">
+    <button class="cookie-close" id="cookieClose" aria-label="Close">&times;</button>
+    <h2>This site uses cookies</h2>
+    <p>We use cookies to improve your browsing experience. See our <a href="#" data-unbuilt="privacy">Privacy Policy</a>.</p>
+    <div class="cookie-actions">
+      <button class="cookie-btn" id="cookieAccept">Accept all</button>
+      <button class="cookie-btn is-outline" id="cookieDecline">Continue without accepting</button>
+      <button class="cookie-prefs-link" id="cookiePrefsToggle" type="button">Preferences</button>
+    </div>
+    <div class="cookie-prefs" id="cookiePrefs">
+      <label><input type="checkbox" checked disabled> Essential</label>
+      <label><input type="checkbox" id="prefMarketing"> Marketing</label>
+      <label><input type="checkbox" id="prefPersonal"> Personalisation</label>
+      <label><input type="checkbox" id="prefAnalytics"> Analytics</label>
+    </div>
+  </div>
+
+</div><!-- /page-wrapper -->
+
+<script src="assets/vendor/gsap.min.js?v=1"></script>
+<script src="assets/vendor/ScrollTrigger.min.js?v=1"></script>
+<script src="assets/vendor/Flip.min.js?v=1"></script>
+<script src="assets/vendor/CustomEase.min.js?v=1"></script>
+<script src="assets/vendor/SplitType.min.js?v=1"></script>
+<script src="assets/vendor/lenis.min.js?v=1"></script>
+<script src="assets/js/main.js?v=1"></script>
+</body>
+</html>
